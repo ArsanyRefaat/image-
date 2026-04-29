@@ -1,0 +1,14 @@
+{
+  "skin_types": [
+    "dry",
+    "normal",
+    "oily"
+  ],
+  "skin_issues": [
+    "acne",
+    "dark_spots",
+    "wrinkles",
+    "redness",
+    "large_pores"
+  ]
+}
